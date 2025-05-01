@@ -9,7 +9,7 @@ body {
   background: url(../images/backgrounds/architecture.jpg) center no-repeat;
   background-size: cover;
   background-attachment: fixed;
-  font-family: Helvetica, Arial, sans-serif;
+  font-family: Mononoki;
   font-size: 100%;
 }
 
@@ -21,11 +21,11 @@ body {
 
 #content {
   padding: 20px;
-  background: rgba(255,255,255,.85);
+  background-color:azure;
 }
 
 h1, h2 {
-  font-family: 'Gabriela', serif;
+  font-family: JetBrains Mono;
   color: #fff;
 }
 
@@ -40,7 +40,7 @@ h2 {
 }
 
 h3 {
-  font-family: 'Gabriela', serif;
+  font-family: ';
   font-size: 1.5em;
   margin-top: .5em;
 }
@@ -53,10 +53,11 @@ img {
 
 p {
   font-size: 1em;
+  color: darksalmon;
 }
 
 a {
-  color: black;
+  color:darksalmon;
   text-decoration: none;
 }
 
