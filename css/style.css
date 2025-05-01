@@ -21,12 +21,12 @@ body {
 
 #content {
   padding: 20px;
-  background: linear-gradient(#fff, rgb(237, 160, 219));
+  background: linear-gradient(#fff, rgb(18, 68, 233));
 }
 
 h1, h2 {
   font-family: 'Gabriela', serif;
-  color: rgb(239, 60, 224);
+  color: rgb(60, 239, 233);
 }
 
 h1 {
@@ -66,7 +66,7 @@ a:hover {
 
 @media only screen and (max-width: 1042px) {
   .wrapper {
-    width: 80%;
+    width: 60%;
   }
 }
 
@@ -81,6 +81,6 @@ a:hover {
     font-size: 1em;
   }
   .wrapper {
-    width: 95%;
+    width: 75%;
   }
 }
