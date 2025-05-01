@@ -9,8 +9,8 @@ body {
   background: url(../images/backgrounds/architecture.jpg) center no-repeat;
   background-size: cover;
   background-attachment: fixed;
-  font-family: Helvetica, Arial, sans-serif;
-  font-size: 100%;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  font-size: 120%;
 }
 
 .wrapper {
@@ -21,12 +21,12 @@ body {
 
 #content {
   padding: 20px;
-  background: rgba(255,255,255,.85);
+  background: linear-gradient(#fff, rgb(18, 68, 233));
 }
 
 h1, h2 {
   font-family: 'Gabriela', serif;
-  color: #fff;
+  color: rgb(60, 239, 233);
 }
 
 h1 {
@@ -66,7 +66,7 @@ a:hover {
 
 @media only screen and (max-width: 1042px) {
   .wrapper {
-    width: 80%;
+    width: 60%;
   }
 }
 
@@ -81,6 +81,6 @@ a:hover {
     font-size: 1em;
   }
   .wrapper {
-    width: 95%;
+    width: 75%;
   }
 }
